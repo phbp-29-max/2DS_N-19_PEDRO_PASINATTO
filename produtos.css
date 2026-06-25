@@ -1,0 +1,174 @@
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+fieldset {
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    background: #fafafa;
+}
+
+legend {
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 0 12px;
+    color: #1a2a6c;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #b21f1f;
+    outline: none;
+    box-shadow: 0 0 8px rgba(178, 31, 31, 0.3);
+}
+
+fieldset label input[type="radio"],
+fieldset label input[type="checkbox"] {
+    width: auto;
+    margin-right: 6px;
+}
+
+fieldset p {
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.botoes {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    color: white;
+}
+
+.btn.enviar {
+    background: #1a2a6c;
+}
+
+.btn.enviar:hover {
+    background: #0f1a45;
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(26, 42, 108, 0.4);
+}
+
+.btn.limpar {
+    background: #b21f1f;
+}
+
+.btn.limpar:hover {
+    background: #8a1818;
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(178, 31, 31, 0.4);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 0.95rem;
+}
+
+thead {
+    background: #1a2a6c;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+    background: #f1f1f1;
+}
+
+tfoot {
+    background: #fdbb2d;
+    font-weight: bold;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .cabecalho {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .botoes {
+        flex-direction: column;
+    }
+
+    table {
+        font-size: 0.8rem;
+    }
+
+    th, td {
+        padding: 8px 4px;
+    }
+}
+
+fieldset {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    border: 1px solid var(--button-bg);
+    border-radius: 8px;
+    padding: 20px;
+    transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+  }
+  
+  legend {
+    color: var(--text-color);
+    font-weight: bold;
+  }
+  
+  input[type="text"],
+  input[type="number"],
+  select {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    border: 1px solid var(--button-bg);
+    padding: 10px;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+  }
+  
+  input::placeholder {
+    color: var(--text-color);
+    opacity: 0.6;
+  }  
+
+  input:focus, select:focus {
+    outline: none;
+    border-color: #555555; 
+  }
+  

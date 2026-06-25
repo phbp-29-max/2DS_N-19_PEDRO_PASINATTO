@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    padding: 20px;
+}
+
+header {
+    background: linear-gradient(135deg, Black, gray, white);
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#logotipo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid white;
+    object-fit: cover;
+}
+
+.cabecalho h1 {
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+.cabecalho h2 {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #1a2a6c;
+    border-bottom: 3px solid #fdbb2d;
+    padding-bottom: 8px;
+}
+
+footer {
+    margin-top: 40px;
+    background: #1a2a6c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+:root {
+    --cor-fundo-tela: #f4f4f9;
+    --cor-fundo-card: #ffffff;
+    --cor-texto: #333333;
+    --cor-borda: #dddddd;
+}
+
+body.dark-mode {
+    --cor-fundo-tela: #121212;
+    --cor-fundo-card: #1e1e1e;
+    --cor-texto: #f0f0f0;
+    --cor-borda: #444444;
+}
+
+body {
+    background-color: var(--cor-fundo-tela);
+    color: var(--cor-texto);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+fieldset {
+    background-color: var(--cor-fundo-card) !important;
+    color: var(--cor-texto) !important;
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    padding: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+legend {
+    color: var(--cor-texto) !important;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+    background-color: var(--cor-fundo-card) !important;
+    color: var(--cor-texto) !important;
+    border: 1px solid var(--cor-borda);
+    padding: 10px;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+label {
+    color: var(--cor-texto) !important;
+}
+
+#secao-formulario,
+#secao-formulario article {
+    background-color: var(--cor-fundo-card)
+}
+
+#secao-tabela,
+#secao-tabela article {
+    background-color: var(--cor-fundo-card)
+}
