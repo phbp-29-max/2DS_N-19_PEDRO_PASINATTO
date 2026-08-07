@@ -1,148 +1,237 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="produtos.css">
-    <title>Empresa vende nada</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Telecomunicações - Guia Completo</title>
+    <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
 
-    <header>
-        <div class="cabecalho">
-            <img src="Saiko.jpg" alt="Logotipo da Empresa" id="logotipo">
-            <div>
-                <h1>Empresa vende nada</h1>
-                <h2>Cadastro de Produtos</h2>
-                <button id="toggle-theme">Alternar Tema</button>
-                <script>
-                    const button = document.getElementById('toggle-theme');
-                  
-                    if (localStorage.getItem('theme') === 'dark') {
-                      document.body.classList.add('dark-mode');
-                    }
-                  
-                    button.addEventListener('click', () => {
-                      document.body.classList.toggle('dark-mode');
-                      
-                      if (document.body.classList.contains('dark-mode')) {
-                        localStorage.setItem('theme', 'dark');
-                      } else {
-                        localStorage.setItem('theme', 'light');
-                      }
-                    });
-                  </script>
+<div class="container">
+
+    <h1>📡 Telecomunicações</h1>
+    <div class="subtitle">
+        A ciência de transmitir informação à distância — do telégrafo ao 5G e à fibra óptica
+    </div>
+
+    <div class="image-wrapper">
+        <div class="image-link" onclick="abrirVideo()">
+            <img 
+                src="width_550.png" 
+                alt="Conectividade no Brasil - Clique para assistir ao vídeo"
+                class="infographic-image"
+            />
+            <div class="play-overlay">
+                <div class="play-icon">▶</div>
+                <span class="play-text">Assistir ao vídeo</span>
             </div>
         </div>
-    </header>
+        <p class="image-caption">📌 Clique na imagem para assistir ao vídeo sobre Conectividade no Brasil</p>
+    </div>
+    
+    <div id="video-container" style="display: none; margin: 2rem 0; border-radius: 1.2rem; overflow: hidden; box-shadow: 0 8px 30px rgba(0, 20, 40, 0.15);">
+        <video controls width="100%" style="display: block;">
+            <source src="Conectividade_no_Brasil.mp4" type="video/mp4">
+            Seu navegador não suporta a reprodução de vídeos.
+        </video>
+    </div>
+    
+    <script>
+    function abrirVideo() {
+        var container = document.getElementById('video-container');
+        if (container.style.display === 'none' || container.style.display === '') {
+            container.style.display = 'block';
+            container.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+            container.style.display = 'none';
+        }
+    }
+    </script>
 
-    <main>
+    <div class="intro-highlight">
+        <strong>🔍 O que são Telecomunicações?</strong><br>
+        É o conjunto de tecnologias e técnicas que permitem a transmissão, recepção e processamento de informações 
+        (voz, dados, imagens, vídeo) por meio de sinais elétricos, ondas eletromagnéticas ou luz, 
+        conectando pessoas e máquinas em qualquer lugar do mundo.
+    </div>
 
-        <section id="secao-formulario">
-            <article>
-                <h3>Formulário de Cadastro de Produtos</h3>
+    <h2>⏳ Evolução histórica</h2>
+    <p>A história das telecomunicações é marcada por saltos tecnológicos que encurtaram distâncias:</p>
 
-                <form action="#" method="post">
+    <div class="grid-cards">
+        <div class="card">
+            <span class="ano">1837</span>
+            <span class="evento">Telégrafo elétrico<br><small>(Código Morse)</small></span>
+        </div>
+        <div class="card">
+            <span class="ano">1876</span>
+            <span class="evento">Telefone<br><small>(Bell)</small></span>
+        </div>
+        <div class="card">
+            <span class="ano">1895</span>
+            <span class="evento">Rádio<br><small>(Marconi)</small></span>
+        </div>
+        <div class="card">
+            <span class="ano">1960s</span>
+            <span class="evento">Satélites<br><small>(Telstar)</small></span>
+        </div>
+        <div class="card">
+            <span class="ano">1980s</span>
+            <span class="evento">Telefonia móvel<br><small>(1G)</small></span>
+        </div>
+        <div class="card">
+            <span class="ano">1990s</span>
+            <span class="evento">Internet comercial<br><small>(WWW)</small></span>
+        </div>
+        <div class="card">
+            <span class="ano">2000s</span>
+            <span class="evento">Banda larga<br><small>(ADSL, Fibra)</small></span>
+        </div>
+        <div class="card">
+            <span class="ano">2020s</span>
+            <span class="evento">5G &amp; IoT<br><small>(Internet das Coisas)</small></span>
+        </div>
+    </div>
 
+    <h2>📶 Tipos de sinais e meios de transmissão</h2>
 
-                    <fieldset>
-                        <legend>Dados do Produto</legend>
+    <h3>📡 Quanto ao sinal</h3>
+    <ul>
+        <li><strong>Analógico:</strong> Variação contínua (ex: voz humana, rádio AM/FM).</li>
+        <li><strong>Digital:</strong> Representado por bits (0 e 1) – mais imune a ruídos, permitindo compressão e correção de erros.</li>
+    </ul>
 
-                        <label for="nome">Nome do Produto:</label>
-                        <input type="text" id="nome" name="nome" placeholder="Ex: Notebook" required>
+    <h3>🔌 Meios de transmissão</h3>
+    <ul>
+        <li><strong>Guiados (cabeados):</strong> 
+            <ul>
+                <li>Par trançado (telefonia, redes Ethernet)</li>
+                <li>Cabo coaxial (TV a cabo, internet)</li>
+                <li><strong>Fibra óptica</strong> – maior capacidade, baixa perda, imune a interferências.</li>
+            </ul>
+        </li>
+        <li><strong>Não guiados (wireless):</strong>
+            <ul>
+                <li>Ondas de rádio (Wi-Fi, Bluetooth, rádio/TV)</li>
+                <li>Micro-ondas (links ponto-a-ponto, satélites)</li>
+                <li>Infravermelho (controles remotos, comunicação de curto alcance)</li>
+            </ul>
+        </li>
+    </ul>
 
-                        <label for="categoria">Categoria:</label>
-                        <select id="categoria" name="categoria">
-                            <option value="componentes">Componentes</option>
-                            <option value="heatset">Heatset</option>
-                            <option value="mouse">Mouse</option>
-                            <option value="teclado">Teclado</option>
-                            <option value="outros">Outros</option>
-                        </select>
+    <h2>🌐 Redes de Telecomunicações</h2>
+    <p>As redes podem ser classificadas por alcance e topologia:</p>
 
-                        <label for="quantidade">Quantidade:</label>
-                        <input type="number" id="quantidade" name="quantidade" min="0" required>
+    <ul>
+        <li><strong>PAN</strong> (Pessoal) – poucos metros (ex: Bluetooth).</li>
+        <li><strong>LAN</strong> (Local) – prédio/campus (ex: rede Wi-Fi).</li>
+        <li><strong>MAN</strong> (Metropolitana) – cidade (ex: redes de operadoras).</li>
+        <li><strong>WAN</strong> (Ampla) – país/continente (ex: internet, backbones).</li>
+    </ul>
 
-                        <label for="valor">Valor (R$):</label>
-                        <input type="number" id="valor" name="valor" step="0.01" min="0" required>
+    <div class="info-box">
+        <strong>🌍 Curiosidade:</strong> Os cabos submarinos de fibra óptica transportam cerca de <strong>99% dos dados intercontinentais</strong>, com latência menor do que satélites.
+    </div>
 
-                        <label for="data">Data de Cadastro:</label>
-                        <input type="date" id="data" name="data" required>
-                    </fieldset>
+    <h2>⚡ Tecnologias que movem o mundo hoje</h2>
 
-                    <fieldset>
-                        <legend>Disponibilidade e Termos</legend>
+    <h3>📱 5G</h3>
+    <p>Redes móveis de quinta geração oferecem <strong>baixa latência</strong> (∼1 ms), <strong>alta velocidade</strong> (até 10 Gbps) e suporte massivo a dispositivos conectados, viabilizando carros autônomos, cidades inteligentes e realidade aumentada.</p>
 
-                        <p>Disponível em Estoque:</p>
-                        <label><input type="radio" name="estoque" value="sim" checked> Sim</label>
-                        <label><input type="radio" name="estoque" value="nao"> Não</label>
+    <h3>🔦 Fibra óptica (FTTH)</h3>
+    <p><strong>Fiber-to-the-Home</strong> leva a fibra até a residência, garantindo velocidades simétricas (upload/download) e estabilidade. É a base da internet de alta performance.</p>
 
-                        <label for="descricao">Descrição:</label>
-                        <textarea id="descricao" name="descricao" rows="4" placeholder="Descreva o produto..."></textarea>
+    <h3>📡 Satélites de baixa órbita (LEO)</h3>
+    <p>Constelações como Starlink e OneWeb prometem internet de baixa latência em áreas remotas, com milhares de satélites próximos à Terra (∼500 km).</p>
 
-                        <label>
-                            <input type="checkbox" name="termos" required> Aceito os Termos e Condições
-                        </label>
-                    </fieldset>
+    <h2>📊 Comparação entre meios de transmissão</h2>
 
-                    <div class="botoes">
-                        <button type="submit" class="btn enviar">Enviar</button>
-                        <button type="reset" class="btn limpar">Limpar</button>
-                    </div>
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Meio</th>
+                    <th>Velocidade típica</th>
+                    <th>Distância</th>
+                    <th>Vantagem</th>
+                    <th>Desvantagem</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Fibra óptica</strong></td>
+                    <td>1 – 800 Gbps</td>
+                    <td>Centenas de km</td>
+                    <td>Alta capacidade, imunidade</td>
+                    <td>Custo de instalação</td>
+                </tr>
+                <tr>
+                    <td><strong>Cabo coaxial</strong></td>
+                    <td>100 Mbps – 1 Gbps</td>
+                    <td>~100 m</td>
+                    <td>Boa relação custo/benefício</td>
+                    <td>Mais suscetível a ruídos</td>
+                </tr>
+                <tr>
+                    <td><strong>Par trançado</strong></td>
+                    <td>10 Mbps – 10 Gbps</td>
+                    <td>~100 m</td>
+                    <td>Barato, fácil de instalar</td>
+                    <td>Perda em longas distâncias</td>
+                </tr>
+                <tr>
+                    <td><strong>Wi-Fi 6</strong></td>
+                    <td>~1 – 10 Gbps</td>
+                    <td>~50 m</td>
+                    <td>Mobilidade, fácil acesso</td>
+                    <td>Interferência, segurança</td>
+                </tr>
+                <tr>
+                    <td><strong>5G</strong></td>
+                    <td>até 10 Gbps</td>
+                    <td>~1 km (célula)</td>
+                    <td>Baixa latência, mobilidade</td>
+                    <td>Infraestrutura densa</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 
-                </form>
-            </article>
-        </section>
+    <h2>🚀 Desafios e o futuro</h2>
+    <ul>
+        <li><strong>Capacidade:</strong> O tráfego global de dados cresce exponencialmente (vídeo, IoT, IA).</li>
+        <li><strong>Latência:</strong> Aplicações críticas (cirurgia remota, veículos autônomos) exigem latência < 1 ms.</li>
+        <li><strong>Segurança e privacidade:</strong> Criptografia e resiliência a ataques são essenciais.</li>
+        <li><strong>Sustentabilidade:</strong> Redes mais eficientes energeticamente e uso de materiais recicláveis.</li>
+    </ul>
 
-        <section id="secao-tabela">
-            <article>
-                <h3>Produtos Cadastrados</h3>
+    <div class="info-box">
+        <strong>🔮 Tendências:</strong> <strong>6G</strong> (já em pesquisa) trará comunicações holográficas, integração com sensores e inteligência artificial embarcada. A <strong>fibra óptica</strong> continuará sendo o pilar das redes troncais, enquanto o <strong>espaço</strong> ganhará protagonismo com satélites e comunicações quânticas.
+    </div>
 
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Nome</th>
-                            <th>Categoria</th>
-                            <th>Quantidade</th>
-                            <th>Valor (R$)</th>
-                            <th>Data de Cadastro</th>
-                            <th>Em Estoque</th>
-                            <th>Ações</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>Notebook Dell</td><td>Outros</td><td>10</td><td>1204,00</td><td>10/01/2026</td><td>Sim</td></tr>
-                        <tr><td>Sansung Galaxs S24</td><td>Outros</td><td>50</td><td>2600,00</td><td>15/02/2026</td><td>Sim</td></tr>
-                        <tr><td>Monitor 144hz</td><td>Monitor</td><td>25</td><td>600,00</td><td>20/02/2026</td><td>Sim</td></tr>
-                        <tr><td>Mouse Attack Shark X11</td><td>Mouse</td><td>20</td><td>180,00</td><td>01/03/2026</td><td>Sim</td></tr>
-                        <tr><td>Teclado Logitec G413</td><td>Teclado</td><td>17</td><td>325,00</td><td>05/03/2026</td><td>Não</td></tr>
-                        <tr><td>Notebook da escola kkk</td><td>Heatset</td><td>1</td><td>3000,00</td><td>10/03/2026</td><td>Sim</td></tr>
-                        <tr><td>Teclado Gaymer</td><td>Teclado</td><td>10</td><td>25,00</td><td>15/03/2026</td><td>Sim</td></tr>
-                        <tr><td>Teclado Mecaníco</td><td>Teclado</td><td>150</td><td>150,00</td><td>20/03/2026</td><td>Sim</td></tr>
-                        <tr><td>Heatset</td><td>Heatset</td><td>15</td><td>150,00</td><td>25/03/2026</td><td>Não</td></tr>
-                        <tr><td>Mouse</td><td>Mouse</td><td>10</td><td>10,00</td><td>01/04/2026</td><td>Sim</td></tr>
-                    </tbody>
-                    <tfoot>
-                        <tr>
-                            <td colspan="6">Total de produtos cadastrados: 10</td>
-                        </tr>
-                    </tfoot>
-                </table>
-            </article>
-        </section>
+    <h2>💡 A óptica nas telecomunicações</h2>
+    <p>
+        Como vimos, a <strong>fibra óptica</strong> é o meio mais avançado para transmissão de dados. 
+        Seu princípio é a <strong>reflexão interna total</strong>: a luz viaja pelo núcleo da fibra 
+        (geralmente sílica) e é refletida pela casca, percorrendo longas distâncias com mínima perda.
+    </p>
+    <p>
+        Além da fibra, a <strong>fotônica</strong> também atua em amplificadores ópticos, 
+        comutadores e multiplexadores por comprimento de onda (WDM), que permitem transmitir 
+        vários canais simultaneamente na mesma fibra, multiplicando a capacidade.
+    </p>
 
-    </main>
+    <div class="footer-note">
+        <span class="badge">educacional</span>
+        &nbsp; <li>Feito por:</li>
+        <li>Eduardo</li>
+        <li>Leonardo</li>
+        <li>Pedro H. B. Pasinatto</li> &nbsp; 
+        <span class="badge">2026</span>
+    </div>
 
-    <footer>
-        <p>Aluno: Pedro H. B. Pasinatto</p>
-        <p>Turma: 2ºC - Desenvolvimento de sistema</p>
-        <p>Curso: Desenvolvimento de Sistema Integrado ao Ensino Médio</p>
-        <p>Ano Letivo: 2026</p>
-        <h2>Infelizmente o cadastro ainda não funciona, suspeito que é porque não tem banco de dados 👍</h2>
-    </footer>
+</div>
+
 </body>
-
 </html>
